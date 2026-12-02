@@ -1,0 +1,5 @@
+1. Remove the exposed SQL backup from public web access and disable directory indexing.
+2. Review web access logs and determine whether the backup was accessed.
+3. Verify server-side authorisation for every patient report download.
+4. Restrict staff portal resources and strengthen authentication.
+5. Patch and monitor the web server, CMS and WAF.

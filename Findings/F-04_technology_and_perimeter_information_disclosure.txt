@@ -1,0 +1,10 @@
+ID: F-04
+Finding: Technology and perimeter information disclosure
+Severity: LOW (informational)
+Location: HTTP response / web technology fingerprinting
+
+Observation: WHOIS, WhatWeb and Wafw00f outputs identify public domain-registration and hosting/technology information, including LiteSpeed and a LiteSpeed WAF. These are reconnaissance observations, not vulnerabilities by themselves.
+
+Potential impact: Technology fingerprints can help an attacker tailor later probing, but no direct compromise is demonstrated.
+
+Recommendation: Minimise unnecessary server banners and exposed metadata where practical; keep the web server, CMS and plugins updated; maintain WAF rules and monitor logs.

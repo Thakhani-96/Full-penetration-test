@@ -1,0 +1,10 @@
+ID: F-02
+Finding: Public directory listing reveals staff login resource
+Severity: MEDIUM (preliminary)
+Location: /staff/
+
+Observation: Evidence notes a directory listing at /staff/ and an accessible login.php resource returning HTTP 200. The captured notes also identify PHP 8.2.36 and Mediroza CMS 1.4.2.
+
+Potential impact: The listing discloses internal application structure and authentication entry points, which can make targeted attacks easier. No successful authentication bypass is established by the supplied evidence.
+
+Recommendation: Disable directory listing; ensure only intended files are web-accessible; protect staff authentication with MFA, rate limiting and secure session settings; review authentication logs; keep the CMS and runtime patched.

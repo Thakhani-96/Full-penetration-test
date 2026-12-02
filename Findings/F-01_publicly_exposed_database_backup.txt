@@ -1,0 +1,10 @@
+ID: F-01
+Finding: Publicly exposed database backup
+Severity: HIGH (preliminary)
+Location: /old/mediroza_db_backup_2019.sql
+
+Observation: A directory listing exposed a downloadable SQL backup. The displayed SQL schema and INSERT statements indicate a staff table with fields for name, role, department, email, phone, national ID, monthly salary and join date. Individual values are intentionally excluded from this report.
+
+Potential impact: Unauthorised parties may obtain staff personal information and compensation data, enabling privacy harm, targeted phishing, identity fraud or further compromise.
+
+Recommendation: Remove the backup from the web root; deny public access to backup and archive extensions; disable directory indexing; store backups outside the document root with least-privilege access; rotate any credentials or secrets found in backups; review access logs and notify affected parties as required.

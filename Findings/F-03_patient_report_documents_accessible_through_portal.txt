@@ -1,0 +1,10 @@
+ID: F-03
+Finding: Patient report documents accessible through portal
+Severity: MEDIUM (preliminary; scope-dependent)
+Location: Patient portal report download workflow
+
+Observation: Screenshots show a patient portal listing pathology reports and a PDF download request. The supplied evidence also shows encrypted/password-protected PDF documents and a password test against a sample file. Patient data is redacted from this portfolio.
+
+Potential impact: If reports can be retrieved by users who are not authorised for the relevant patient, confidentiality could be seriously affected. The screenshots alone do not establish an IDOR or cross-account access flaw.
+
+Recommendation: Verify server-side authorisation for every report download; bind each report to the authenticated patient; use unguessable identifiers as defence-in-depth; audit download events; use strong unique PDF passwords only as an additional layer, not as a substitute for access control.
